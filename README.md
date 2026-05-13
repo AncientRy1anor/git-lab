@@ -1,3 +1,1 @@
-# Git Lab
-## First update
-Feature A line
+# Git Lab (change from clone)
